@@ -1,0 +1,17 @@
+{
+  "name": "ads-retargeting-full-funnel-matrix",
+  "displayName": "Thiết kế phễu Remarketing đa tầng (3, 7, 14, 30 và 90 ngày)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ads-retargeting-full-funnel-matrix",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế phễu Remarketing đa tầng (3, 7, 14, 30 và 90 ngày) - Xây dựng ma trận Remarketing đa kênh theo từng cửa sổ thời gian | AI Skill Quảng cáo Tăng trưởng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ads-retargeting-full-funnel-matrix cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ads-retargeting-full-funnel-matrix"
+  ]
+}
